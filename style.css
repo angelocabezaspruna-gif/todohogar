@@ -1,0 +1,423 @@
+/* ================= RESET GENERAL ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ================= CONTENEDOR ================= */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 60px 0;
+}
+
+/* ================= HEADER ================= */
+
+header {
+    background-color: #0b2545;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* ================= LOGO ================= */
+
+.logo {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    text-transform: lowercase;
+}
+
+.logo span {
+    color: #ffcc00;
+}
+
+/* ================= MENÚ ================= */
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #ffcc00;
+}
+
+/* ================= HERO BANNER ================= */
+
+.hero-banner {
+    background:
+    linear-gradient(rgba(11,37,69,0.7), rgba(11,37,69,0.7)),
+    url('img/canastos.jpg');
+
+    background-size: cover;
+    background-position: center;
+
+    height: 85vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero-content h2 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 20px;
+    margin-bottom: 35px;
+}
+
+/* ================= BOTÓN PRINCIPAL ================= */
+
+.btn-primary {
+    display: inline-block;
+    background-color: #ffcc00;
+    color: #0b2545;
+    padding: 14px 35px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #e6b800;
+    transform: scale(1.05);
+}
+
+/* ================= NOSOTROS ================= */
+
+.about-section {
+    background-color: white;
+    text-align: center;
+}
+
+.about-section h3 {
+    font-size: 42px;
+    color: #0b2545;
+    margin-bottom: 20px;
+}
+
+.about-section p {
+    max-width: 850px;
+    margin: auto;
+    color: #666;
+    font-size: 18px;
+}
+
+/* ================= BENEFICIOS ================= */
+
+.benefits {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 50px;
+}
+
+.benefit-card {
+    background-color: #f0f4f8;
+    width: 320px;
+    padding: 30px;
+    border-radius: 12px;
+    border-left: 6px solid #ffcc00;
+    transition: 0.3s ease;
+}
+
+.benefit-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.benefit-card h4 {
+    color: #0b2545;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+/* ================= PROMOCIÓN ================= */
+
+.promo-section {
+    background-color: #ffcc00;
+    text-align: center;
+    color: #0b2545;
+}
+
+.promo-section h3 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.promo-section p {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* ================= PRODUCTOS ================= */
+
+.products-section {
+    background-color: #f4f7f6;
+}
+
+.products-section h3 {
+    text-align: center;
+    font-size: 42px;
+    color: #0b2545;
+    margin-bottom: 50px;
+}
+
+/* GRID AUTOMÁTICO Y RESPONSIVO */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* TARJETAS */
+
+.product-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.15);
+}
+
+/* IMÁGENES */
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+/* TÍTULO */
+
+.product-card h4 {
+    color: #0b2545;
+    margin-bottom: 12px;
+    font-size: 22px;
+}
+
+/* DESCRIPCIÓN */
+
+.product-card p {
+    color: #777;
+    margin-bottom: 20px;
+    font-size: 15px;
+    flex-grow: 1;
+}
+
+/* PRECIO */
+
+.price {
+    font-size: 28px;
+    color: #0b2545;
+    font-weight: bold;
+}
+
+/* ================= GALERÍA OPTIMIZADA ================= */
+
+.gallery-section {
+    background-color: white;
+}
+
+.gallery-section h3 {
+    text-align: center;
+    font-size: 42px;
+    color: #0b2545;
+    margin-bottom: 50px;
+}
+
+/* Contenedor en Grid responsivo */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* Caja contenedora para cada foto (control de desbordes) */
+.gallery-item {
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    background-color: #f9f9f9;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+/* Efecto elegante al pasar el cursor */
+.gallery-grid img:hover {
+    transform: scale(1.08);
+    filter: brightness(90%);
+}
+
+/* ================= CONTACTO ================= */
+
+.contact-section {
+    background-color: #f8f9fa;
+    text-align: center;
+}
+
+.contact-section h3 {
+    font-size: 42px;
+    color: #0b2545;
+    margin-bottom: 15px;
+}
+
+.contact-section p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* FORMULARIO */
+
+.contact-form {
+    max-width: 700px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #0b2545;
+}
+
+/* BOTÓN */
+
+.btn-submit {
+    background-color: #0b2545;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn-submit:hover {
+    background-color: #134074;
+    transform: scale(1.02);
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+    background-color: #0b2545;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+footer p {
+    margin-bottom: 10px;
+}
+
+.academic-note {
+    color: #cbd5e0;
+    font-size: 14px;
+}
+
+/* ================= RESPONSIVE DESIGN (MÓVIL) ================= */
+
+@media(max-width:768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px; /* Ajuste cómodo para móviles */
+    }
+
+    .hero-content h2 {
+        font-size: 35px;
+    }
+
+    .hero-content p {
+        font-size: 17px;
+    }
+
+    .about-section h3,
+    .products-section h3,
+    .gallery-section h3,
+    .contact-section h3 {
+        font-size: 32px;
+    }
+
+    .product-card img {
+        height: 180px;
+    }
+}

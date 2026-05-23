@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo Hogar - Examen Programación IV</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <h1 class="logo">todo<span>hogar</span></h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero-banner">
+            <div class="hero-content">
+                <h2>Todo lo que tu hogar necesita en un solo lugar</h2>
+                <p>Descubre nuestras exclusivas colecciones para renovar tu espacio con estilo, calidad y los mejores precios del mercado.</p>
+                <a href="#productos" class="btn-primary">Ver Catálogo</a>
+            </div>
+        </section>
+
+        <section id="nosotros" class="about-section">
+            <div class="container">
+                <h3>Nuestra Empresa</h3>
+                <p>En <strong>Todo Hogar</strong>, nos dedicamos a transformar casas en verdaderos hogares. Inspirados en las tendencias modernas de organización, decoración y menaje, ofrecemos soluciones prácticas y estéticas para cada rincón de tu hogar. Nos esforzamos por brindar productos duraderos que combinen funcionalidad con un diseño excepcional.</p>
+                <div class="benefits">
+                    <div class="benefit-card">
+                        <h4>Calidad Garantizada</h4>
+                        <p>Materiales seleccionados para asegurar la máxima durabilidad en el día a día.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <h4>Diseño Moderno</h4>
+                        <p>Estilos vanguardistas que se adaptan perfectamente a tu identidad y espacio.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="productos" class="products-section">
+            <div class="container">
+                <h3>Productos Destacados</h3>
+                <div class="products-grid">
+                    
+                    <article class="product-card">
+                        <img src="img/cama.png" alt="Edredón Confort Beige">
+                        <h4>Edredón Confort Beige</h4>
+                        <p>Juego de edredón acolchado ultra suave con fundas de almohada a juego. Ideal para un descanso pleno.</p>
+                        <span class="price">$45.00</span>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="img/cuchillos.png" alt="Set de Cuchillos Profesionales">
+                        <h4>Set de Cuchillos de Cocina</h4>
+                        <p>Hojas de acero inoxidable de alta precisión con mangos ergonómicos y elegante bloque magnético de madera.</p>
+                        <span class="price">$32.50</span>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="img/canastos.jpg" alt="Canastos Organizadores de Mimbre">
+                        <h4>Canastos de Mimbre Eco</h4>
+                        <p>Set de tres cestas tejidas a mano con fibras naturales. Almacenamiento elegante y ecológico.</p>
+                        <span class="price">$24.90</span>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="img/tazon.png" alt="Tazón de Acero Inoxidable">
+                        <h4>Tazón de Acero Multiusos</h4>
+                        <p>Bol premium de acero inoxidable con base antideslizante, perfecto para repostería, ensaladas o mezclas.</p>
+                        <span class="price">$18.00</span>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="img/bano.png" alt="Organizador de Baño Angular">
+                        <h4>Organizador Angular de Baño</h4>
+                        <p>Estante gris moderno con ventosas de alta sujeción. Maximiza el espacio de tu ducha con elegancia.</p>
+                        <span class="price">$15.00</span>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="gallery-section">
+            <div class="container">
+                <h3>Galería de Espacios</h3>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="img/cama.png" alt="Ambiente Dormitorio Todo Hogar">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="img/cuchillos.png" alt="Implementos de Cocina Premium">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="img/canastos.jpg" alt="Organización con Canastos de Mimbre">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="img/tazon.png" alt="Menaje de Cocina Moderno">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="img/bano.png" alt="Línea de Porcelana y Baño">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="img/canastos.jpg" alt="Estilo y Decoración de Interiores">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact-section">
+            <div class="container">
+                <h3>Contacto</h3>
+                <p>¿Tienes dudas o deseas realizar un pedido personalizado? Escríbenos.</p>
+                <form class="contact-form" onsubmit="event.preventDefault();">
+                    <input type="text" placeholder="Tu Nombre Completo" required>
+                    <input type="email" placeholder="Tu Correo Electrónico" required>
+                    <textarea placeholder="¿En qué te podemos ayudar?" rows="5" required></textarea>
+                    <button type="submit" class="btn-submit">Enviar Mensaje</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Todo Hogar S.A. Todos los derechos reservados.</p>
+            <p class="academic-note">Proyecto Académico - Desarrollado por <strong>Angelo Jair Cabezas Pruna</strong> (5to Semestre "B") - UTLVTE</p>
+        </div>
+    </footer>
+
+</body>
+</html>
